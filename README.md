@@ -1,16 +1,24 @@
-# Hi, I'm David 👋
+# Hi, I'm David
 
 Junior Developer at **Opium Systems** in Brno, studying Computer Science at **FI MUNI**.
 
-At work I build business solutions on **SharePoint Online**, **Skybow** and **Microsoft 365**: lists, forms, automations and SPFx web parts.
-In my free time I build small web apps, mostly for learning and for people around me.
+At work I build business solutions on **SharePoint Online**, **Skybow** and **Microsoft 365**.
+In my free time I build tools around AI agents and small web apps.
 
-### 🛠️ Stack
-TypeScript · JavaScript · C# · Python · HTML/CSS · Next.js · SharePoint / SPFx · Skybow · Microsoft 365
+### Agentic Platform
+**[agentic-platform](https://github.com/DejviDes/agentic-platform)** – a local control center for teams of
+Claude Code agents. Your projects become a 3D city, every floor has a lead agent with a team,
+and you approve their steps with one click. Node.js · Three.js · Claude Agent SDK. *Alpha.*
 
-### ⭐ Main project
-**[Digitálny hub školy](https://github.com/DejviDes/DigitalnyHubSkoly)** – a school intranet on SharePoint Online + Skybow
-(HR, finance, assets and teaching agenda, requests with approvals), started as my project at SPŠE Piešťany.
+<a href="https://github.com/DejviDes/agentic-platform"><img src="https://raw.githubusercontent.com/DejviDes/agentic-platform/main/docs/images/city-demo.png" width="640" alt="Agentic Platform: projects as a 3D city"></a>
 
-### 📫 Elsewhere
+### Other projects
+- **[Digitálny hub školy](https://github.com/DejviDes/DigitalnyHubSkoly)** – a school intranet on SharePoint Online + Skybow
+  (HR, finance, assets, teaching agenda, requests with approvals), started at SPŠE Piešťany.
+- **[Lingua](https://github.com/DejviDes/lingua)** – <krátky popis>
+
+### Stack
+TypeScript · JavaScript · Node.js · Three.js · C# · Python · Next.js · SharePoint / SPFx · Skybow · Microsoft 365
+
+### Elsewhere
 [LinkedIn](https://www.linkedin.com/in/trebatickydavid)
