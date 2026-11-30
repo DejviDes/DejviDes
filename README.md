@@ -15,7 +15,8 @@ and you approve their steps with one click. Node.js · Three.js · Claude Agent 
 ### Other projects
 - **[Digitálny hub školy](https://github.com/DejviDes/DigitalnyHubSkoly)** – a school intranet on SharePoint Online + Skybow
   (HR, finance, assets, teaching agenda, requests with approvals), started at SPŠE Piešťany.
-- **[Lingua](https://github.com/DejviDes/lingua)** – <krátky popis>
+- **[Lingua](https://github.com/DejviDes/lingua)** – a personal PWA for learning English from B1 to B2+:
+  vocabulary and grammar drills with spaced repetition (SM-2). Next.js · Supabase.
 
 ### Stack
 TypeScript · JavaScript · Node.js · Three.js · C# · Python · Next.js · SharePoint / SPFx · Skybow · Microsoft 365
