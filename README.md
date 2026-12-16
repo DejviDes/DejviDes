@@ -6,16 +6,16 @@ At work I build business solutions on **SharePoint Online**, **Skybow** and **Mi
 In my free time I build tools around AI agents and small web apps.
 
 ### Agentic Platform
-**[agentic-platform](https://github.com/DejviDes/agentic-platform)** – a local control center for teams of
+**[agentic-platform](https://github.com/trebatickydavid/agentic-platform)** – a local control center for teams of
 Claude Code agents. Your projects become a 3D city, every floor has a lead agent with a team,
 and you approve their steps with one click. Node.js · Three.js · Claude Agent SDK. *Alpha.*
 
-<a href="https://github.com/DejviDes/agentic-platform"><img src="https://raw.githubusercontent.com/DejviDes/agentic-platform/main/docs/images/city-demo.png" width="640" alt="Agentic Platform: projects as a 3D city"></a>
+<a href="https://github.com/trebatickydavid/agentic-platform"><img src="https://raw.githubusercontent.com/trebatickydavid/agentic-platform/main/docs/images/city-demo.png" width="640" alt="Agentic Platform: projects as a 3D city"></a>
 
 ### Other projects
 - **[Digitálny hub školy](https://www.digitalnyhubskoly.sk)** – a school intranet on SharePoint Online + Skybow
   (HR, finance, assets, teaching agenda, requests with approvals), started at SPŠE Piešťany.
-- **[Lingua](https://github.com/DejviDes/lingua)** – a personal PWA for learning English from B1 to B2+:
+- **[Lingua](https://github.com/trebatickydavid/lingua)** – a personal PWA for learning English from B1 to B2+:
   vocabulary and grammar drills with spaced repetition (SM-2). Next.js · Supabase.
 
 ### Stack
